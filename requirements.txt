@@ -1,0 +1,6 @@
+Flask>=2.0
+numpy
+scikit-fuzzy
+matplotlib
+scipy
+networkx
